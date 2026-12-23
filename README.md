@@ -1,4 +1,12 @@
-# Vorwerk Kobold for Home Assistant
+# Kobold VR7 for Home Assistant (unofficial, modified version)
+
+> **Modified version** of [TWIX99b/ha-vorwerk-kobold](https://github.com/TWIX99b/ha-vorwerk-kobold)
+> by Niklas Boose, MIT License. See [CHANGES.md](CHANGES.md) for the differences,
+> [LICENSE](LICENSE) and [NOTICE](NOTICE). Please report problems with this
+> version here and not to the original author.
+>
+> It uses the same integration domain (`kobold`) and replaces the original;
+> both cannot be installed at the same time.
 
 [![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
 
@@ -57,9 +65,9 @@ syncs from a **VK7** stick vacuum.
 ## Installation
 
 1. HACS → three dots → *Custom repositories* → add
-   `https://github.com/TWIX99b/ha-vorwerk-kobold` as *Integration*.
-2. Install **Vorwerk Kobold** and restart Home Assistant.
-3. *Settings → Devices & services → Add integration → Vorwerk Kobold*.
+   `https://github.com/warper312/ha-vorwerk-kobold-vr7-hasi` as *Integration*.
+2. Install **Kobold VR7 (unofficial, modified)** and restart Home Assistant.
+3. *Settings → Devices & services → Add integration → Kobold VR7 (unofficial, modified)*.
 4. Enter the e-mail address of your MyKobold app, then the code you receive.
 
 ### Clean by area
@@ -117,7 +125,7 @@ für den VK7 sind experimentell.
 
 **Einrichtung:** Über HACS als benutzerdefiniertes Repository hinzufügen,
 installieren, neu starten, dann *Einstellungen → Geräte & Dienste →
-Integration hinzufügen → Vorwerk Kobold*. E-Mail der MyKobold-App eingeben und
+Integration hinzufügen → Kobold VR7 (unofficial, modified)*. E-Mail der MyKobold-App eingeben und
 den Code aus der E-Mail bestätigen. Läuft die Anmeldung ab, meldet Home
 Assistant das unter *Reparaturen* – einfach neu anmelden.
 

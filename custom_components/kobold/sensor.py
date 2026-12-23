@@ -123,6 +123,11 @@ def _cleaning_attrs(robot: RobotData) -> dict[str, Any]:
         "start": run.start,
         "end": run.end,
         "zones": [r.track_name for r in run.runs if r.track_name],
+        "rooms": [
+            {"id": r.track_uuid, "name": r.track_name, "state": r.state, "area": r.area}
+            for r in run.runs
+            if r.track_name
+        ],
     }
 
 

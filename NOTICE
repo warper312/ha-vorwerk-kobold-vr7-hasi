@@ -8,3 +8,12 @@ a new implementation; no source code was copied.
 
 Vorwerk and Kobold are trademarks of Vorwerk SE & Co. KG. This project is not
 affiliated with or endorsed by Vorwerk.
+
+---
+
+This is a modified version of ha-vorwerk-kobold by Niklas Boose
+(https://github.com/TWIX99b/ha-vorwerk-kobold), based on version 0.8.0 and
+distributed under the same MIT License (see LICENSE). It is maintained
+separately and is not endorsed by the original author.
+
+Changes in this version are listed in CHANGES.md.

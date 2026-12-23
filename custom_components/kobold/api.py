@@ -222,9 +222,12 @@ class KoboldApi:
         return [t for t in result or [] if isinstance(t, dict)]
 
     async def cleaning_maps(self, robot_id: str) -> list[dict[str, Any]]:
-        result = await self._orbital(
-            "GET", f"/robots/{robot_id}/cleaningmaps?cleaning_types[]=persistent"
-        )
+        # "persistent" only covers whole-map runs; room runs are of type "zone".
+        path = f"/robots/{robot_id}/cleaningmaps?cleaning_types[]=persistent"
+        try:
+            result = await self._orbital("GET", f"{path}&cleaning_types[]=zone")
+        except KoboldApiError:
+            result = await self._orbital("GET", path)
         if isinstance(result, dict):
             result = result.get("cleaning_maps") or result.get("maps") or [result]
         return [m for m in result or [] if isinstance(m, dict)]
